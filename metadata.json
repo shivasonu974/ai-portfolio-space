@@ -1,0 +1,6 @@
+{
+  "name": "AI Portfolio Space",
+  "description": "Showcase personal skills, work timeline experiences, and project details. Managed by a full-stack Node server, JSON Database, and an interactive Gemini AI Assistant chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

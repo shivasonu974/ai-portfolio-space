@@ -1,0 +1,153 @@
+{
+  "config": {
+    "name": "Shiva Sonu",
+    "title": "Full-Stack Engineer & AI Craftsman",
+    "bio": "Hi, I'm Shiva! I design and build robust full-stack platforms, engineering intelligent AI systems and highly tactical web applications with flawless UI micro-interactions.",
+    "email": "shivasonu974@gmail.com",
+    "github": "https://github.com/shivasonu974",
+    "linkedin": "https://linkedin.com/in/shivasonu974",
+    "passcode": "admin123",
+    "customPrompt": "You are the AI Assistant representing Shiva Sonu, a skilled Full-Stack Engineer. Answer questions about Shiva's credentials, project portfolio, skills, and work history. Be professional, direct, friendly, and speak in the first person singular (e.g. 'I built DevFlow because...'). Keep answers concise and strictly accurate based on Shiva's actual portfolio data."
+  },
+  "projects": [
+    {
+      "id": "proj_1",
+      "title": "DevFlow: Smart Code Hub",
+      "description": "An AI-powered workspace organizer that integrates with task managers to index repositories, prioritize tickets, and generate smart markdown summaries of developer progress.",
+      "category": "AI & Full-Stack",
+      "techStack": [
+        "React",
+        "Express",
+        "Node.js",
+        "Gemini API",
+        "Tailwind CSS"
+      ],
+      "liveUrl": "https://github.com",
+      "githubUrl": "https://github.com",
+      "featured": true
+    },
+    {
+      "id": "proj_2",
+      "title": "Aura: Collaborative Board",
+      "description": "Real-time vector whiteboarding workspace supporting visual diagram exports, live cursor presence, shape grouping, and infinite responsive grids.",
+      "category": "Frontend engineering",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Canvas API",
+        "Lucide React"
+      ],
+      "liveUrl": "https://github.com",
+      "githubUrl": "https://github.com",
+      "featured": true
+    },
+    {
+      "id": "proj_3",
+      "title": "QuantJS: Interactive Finance Dashboard",
+      "description": "A fast data visualization analytics pipeline mapping mock financial aggregates, complete with customized multi-axis charting, spreadsheet imports, and trend reporting models.",
+      "category": "Data Visualization",
+      "techStack": [
+        "React",
+        "Recharts",
+        "Express",
+        "D3.js",
+        "Tailwind CSS"
+      ],
+      "liveUrl": "https://github.com",
+      "githubUrl": "https://github.com",
+      "featured": false
+    }
+  ],
+  "skills": [
+    {
+      "id": "sk_1",
+      "name": "React / Next.js",
+      "category": "frontend",
+      "level": 95
+    },
+    {
+      "id": "sk_2",
+      "name": "TypeScript",
+      "category": "frontend",
+      "level": 90
+    },
+    {
+      "id": "sk_3",
+      "name": "Tailwind CSS & Motion",
+      "category": "frontend",
+      "level": 95
+    },
+    {
+      "id": "sk_4",
+      "name": "Node.js / Express",
+      "category": "backend",
+      "level": 88
+    },
+    {
+      "id": "sk_5",
+      "name": "Python / FastAPI",
+      "category": "backend",
+      "level": 80
+    },
+    {
+      "id": "sk_6",
+      "name": "PostgreSQL & SQLite",
+      "category": "database",
+      "level": 85
+    },
+    {
+      "id": "sk_7",
+      "name": "MongoDB & Cloud Firestore",
+      "category": "database",
+      "level": 82
+    },
+    {
+      "id": "sk_8",
+      "name": "Google GenAI SDK Integration",
+      "category": "other",
+      "level": 92
+    },
+    {
+      "id": "sk_9",
+      "name": "System Architecture Design",
+      "category": "other",
+      "level": 85
+    }
+  ],
+  "experiences": [
+    {
+      "id": "exp_1",
+      "role": "Senior Full-Stack Engineer",
+      "company": "Nexus AI Solutions",
+      "duration": "2024 - Present",
+      "description": "Architected micro-frontends and robust data pipelines. Led development on responsive developer tooling and deployed high-traffic node services. Integrated smart model logic boosting team throughput by 40%.",
+      "type": "work"
+    },
+    {
+      "id": "exp_2",
+      "role": "Software Engineer",
+      "company": "Buildlabs Studio",
+      "duration": "2022 - 2024",
+      "description": "Authored fluid components, reduced client load times by 25% via visual lazy-loading, and implemented local offline fallback repositories on mobile web-views.",
+      "type": "work"
+    },
+    {
+      "id": "exp_3",
+      "role": "B.S. in Computer Science",
+      "company": "Tech State University",
+      "duration": "2018 - 2022",
+      "description": "Specialized in software-engineering principles, systems architecture, and web development. Graduate assistant for frontend web development labs.",
+      "type": "education"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_init",
+      "senderName": "Jessica Lin (Product Manager)",
+      "senderEmail": "jessica@example.com",
+      "content": "Hi Alex, I was deeply impressed with your DevFlow project. We have an opening for a Senior Engineer with Gemini integration skills in our group. Let's schedule a brief sync!",
+      "timestamp": 1781290000000
+    }
+  ]
+}
